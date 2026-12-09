@@ -556,6 +556,15 @@ export const MODEL_OPTIONS: Record<string, ModelOption[]> = {
       temperature: 1.0,
       dollarSigns: 1,
     },
+    // https://platform.minimax.io/docs/guides/text-generation
+    {
+      name: "MiniMax-M4",
+      displayName: "MiniMax M4",
+      description: "Flagship multimodal model for long-horizon coding",
+      contextWindow: 1_000_000,
+      temperature: 1.0,
+      dollarSigns: 2,
+    },
     {
       name: "MiniMax-M2.7-highspeed",
       displayName: "MiniMax M2.7 High Speed",
